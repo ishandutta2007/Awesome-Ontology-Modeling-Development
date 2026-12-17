@@ -109,7 +109,21 @@ The **Ontology Modeling & Knowledge Graph** sector is estimated at **$3.2–4.5B
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Ontology-Modeling-Development&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Ontology-Modeling-Development&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Ontology-Modeling-Development&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Ontology-Modeling-Development&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Ontology-Modeling-Development&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Ontology-Modeling-Development&type=date&legend=top-left)
+
+---
+
+## ☕ Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it for your own use
+- 📢 **Sharing** it with colleagues and peers
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support helps maintain and improve this resource for the ontology modeling and knowledge graph community. Thank you! 🙏
 
 ---
 
