@@ -31,7 +31,7 @@ The **Ontology Modeling & Knowledge Graph** sector is estimated at **$3.2–4.5B
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[Hasura GraphQL Engine](https://github.com/hasura/graphql-engine)** [![Stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social)](https://github.com/hasura/graphql-engine/stargazers) | 32,122 | Open-source GraphQL engine (Apache 2.0) turning PostgreSQL into instant GraphQL API—queries, nested joins, aggregates, mutations, realtime subscriptions. Declarative row/column-level permissions. Actions, Remote Schemas, Event Triggers. Self-hostable Community Edition free. **Best for**: devs wanting instant permission-aware GraphQL API over PostgreSQL. |
 | **[Cube Core](https://github.com/cube-js/cube)** [![Stars](https://img.shields.io/github/stars/cube-js/cube?style=social)](https://github.com/cube-js/cube/stargazers) | 21,445 | Leading open-source semantic layer (Apache 2.0 backend, MIT client) on top of Snowflake, BigQuery, Redshift, Databricks. Define metrics, dimensions, join paths once as code. Pre-aggregation caching. APIs: SQL, REST, GraphQL, **MCP server for AI agents**, DAX/MDX. **Best for**: governed metric layer with multi-protocol access for BI, embedded analytics, AI agents. |
@@ -51,7 +51,7 @@ The **Ontology Modeling & Knowledge Graph** sector is estimated at **$3.2–4.5B
 | **[Blazegraph](https://github.com/blazegraph/database)** [![Stars](https://img.shields.io/github/stars/blazegraph/database?style=social)](https://github.com/blazegraph/database/stargazers) | 987 | High-performance RDF graph database (GPLv2) with SPARQL 1.1, RDFS/OWL reasoning, quad store. Used by Wikidata. **Best for**: large-scale RDF knowledge graphs with SPARQL endpoints. |
 | **[Eclipse RDF4J](https://github.com/eclipse/rdf4j)** [![Stars](https://img.shields.io/github/stars/eclipse/rdf4j?style=social)](https://github.com/eclipse/rdf4j/stargazers) | 430 | Java framework (BSD-3) for RDF processing—parsing, storing, querying (SPARQL), reasoning. Multiple backends (memory, native, Elasticsearch). **Best for**: JVM-based semantic web applications. |
 
-> **Sorting:** By GitHub stars descending. Star badges link to each repo's stargazers page. Style: `social`, color: `white` (default).
+> **Sorting:** By GitHub_Stars descending. Stars_Badges link to each repo's stargazers page. Style: `social`, color: `white` (default).
 
 ### 📦 Additional Strong Open-Source Options
 
@@ -84,7 +84,7 @@ The **Ontology Modeling & Knowledge Graph** sector is estimated at **$3.2–4.5B
 
 1. **Fork** the repo.
 2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, SaaS or open-source, pricing/free-tier (for SaaS), stars (for OSS).
+3. Include: name, link, 1–2 sentence description, SaaS or open-source, pricing/free-tier (for SaaS), GitHub_Stars (for OSS).
 4. Submit PR with a short explanation.
 
 ⭐ **Star the repo if you find it useful!**
